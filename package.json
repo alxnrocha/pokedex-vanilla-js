@@ -1,0 +1,11 @@
+{
+  "name": "pokedex-vanilla-js",
+  "version": "1.0.0",
+  "description": "Interactive Pokedex and battle simulator built with vanilla JavaScript and PokeAPI",
+  "scripts": {
+    "dev": "npx serve ."
+  },
+  "keywords": ["pokedex", "pokemon", "javascript", "es-modules", "pokeapi"],
+  "author": "Alexandre Rocha",
+  "license": "MIT"
+}
